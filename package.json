@@ -1,0 +1,25 @@
+{
+  "name": "jmd",
+  "version": "1.0.0",
+  "description": "A production-grade corporate website built for a commercial civil engineering and government contracting firm based in Gurugram, Haryana. This project serves as a live, fully deployed business platform handling client inquiries, showcasing construction portfolios, and maintaining a verified presence on Google Search.",
+  "main": "index.js",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "dev": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rishabh3510/JMD.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rishabh3510/JMD/issues"
+  },
+  "homepage": "https://github.com/rishabh3510/JMD#readme",
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}
